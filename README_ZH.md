@@ -1,3 +1,5 @@
+> **已归档。** 功能已合并到 [`iotdb-data-browser`](https://github.com/iotdb-ecosystem/iotdb-data-browser) 与 [`iotdb-rest-dashboard`](https://github.com/iotdb-ecosystem/iotdb-rest-dashboard)。
+
 # IoTDB GUI 控制台客户端
 
 面向连接面板、元数据浏览器和分页结果网格的轻量 .NET 客户端，通过 REST 同时支持树模型与表模型。

@@ -1,3 +1,5 @@
+> **Archived.** Consolidated into [`iotdb-data-browser`](https://github.com/iotdb-ecosystem/iotdb-data-browser) and [`iotdb-rest-dashboard`](https://github.com/iotdb-ecosystem/iotdb-rest-dashboard).
+
 # IoTDB GUI Console Client
 
 A small .NET client for connection panels, metadata explorers, and paged result grids. It supports both the Tree model and the Table model over REST.
