@@ -37,7 +37,3 @@ dotnet test Iotdb.Gui.Console.Tests/Iotdb.Gui.Console.Tests.csproj
 ```
 
 Tests use an in-memory HTTP handler and do not require a running server.
-
-## Provenance
-
-This project is the Apache IoTDB counterpart of [`ericyangpan/TDengineGUI`](https://github.com/ericyangpan/TDengineGUI), a TDengine GUI tool integration. Upstream is licensed under CC0-1.0; any upstream code adapted for IoTDB remains under that license. Attribution is recorded in [NOTICE](NOTICE).

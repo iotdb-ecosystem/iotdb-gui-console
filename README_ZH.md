@@ -37,7 +37,3 @@ dotnet test Iotdb.Gui.Console.Tests/Iotdb.Gui.Console.Tests.csproj
 ```
 
 测试使用内存 HTTP handler，不需要启动服务端。
-
-## 上游来源
-
-本项目是 [`ericyangpan/TDengineGUI`](https://github.com/ericyangpan/TDengineGUI) 的 Apache IoTDB 对应实现，该上游是面向 TDengine 的 GUI 集成。上游采用 CC0-1.0 协议，本项目改编自上游的部分沿用该协议，署名见 [NOTICE](NOTICE)。
